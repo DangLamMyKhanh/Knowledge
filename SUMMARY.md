@@ -38,6 +38,11 @@
 * [📂 Cybersecurity Tools](cybersecurity-tools/README.md)
   * [Burp Suite](cybersecurity-tools/burp-suite.md)
 
+## 📂 SOC L1 Operations&#x20;
+
+* [📝 SOC L1 Alert Triage & Prioritisation](soc-l1-operations/soc-l1-alert-triage-and-prioritisation.md)
+* [📜 Alert Reporting, Escalation & Crisis Communication](soc-l1-operations/alert-reporting-escalation-and-crisis-communication.md)
+
 ## 🧠 AI FOR CYBERSECURITY
 
 * [📂 Data Processing for Security](ai-for-cybersecurity/data-processing-for-security/README.md)
