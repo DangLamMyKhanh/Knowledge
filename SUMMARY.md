@@ -42,6 +42,8 @@
 
 * [📝 SOC L1 Alert Triage & Prioritisation](soc-l1-operations/soc-l1-alert-triage-and-prioritisation.md)
 * [📜 Alert Reporting, Escalation & Crisis Communication](soc-l1-operations/alert-reporting-escalation-and-crisis-communication.md)
+* [💼 SOC Workbooks, Asset & Identity Lookups](soc-l1-operations/soc-workbooks-asset-and-identity-lookups.md)
+* [🛠️ SOC Metrics, SLAs & Performance Optimization](soc-l1-operations/soc-metrics-slas-and-performance-optimization.md)
 
 ## 🧠 AI FOR CYBERSECURITY
 
