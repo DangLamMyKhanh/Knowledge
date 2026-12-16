@@ -38,12 +38,16 @@
 * [📂 Cybersecurity Tools](cybersecurity-tools/README.md)
   * [Burp Suite](cybersecurity-tools/burp-suite.md)
 
-## 📂 SOC L1 Operations&#x20;
+## 📝 SOC OPERATIONS & BLUE TEAM
 
-* [📝 SOC L1 Alert Triage & Prioritisation](soc-l1-operations/soc-l1-alert-triage-and-prioritisation.md)
-* [📜 Alert Reporting, Escalation & Crisis Communication](soc-l1-operations/alert-reporting-escalation-and-crisis-communication.md)
-* [💼 SOC Workbooks, Asset & Identity Lookups](soc-l1-operations/soc-workbooks-asset-and-identity-lookups.md)
-* [🛠️ SOC Metrics, SLAs & Performance Optimization](soc-l1-operations/soc-metrics-slas-and-performance-optimization.md)
+* [📂 SOC L1 Operations](soc-operations-and-blue-team/soc-l1-operations/README.md)
+  * [📜 Alert Reporting, Escalation & Crisis Communication](soc-operations-and-blue-team/soc-l1-operations/alert-reporting-escalation-and-crisis-communication.md)
+  * [💼 SOC Workbooks, Asset & Identity Lookups](soc-operations-and-blue-team/soc-l1-operations/soc-workbooks-asset-and-identity-lookups.md)
+  * [📝 SOC L1 Alert Triage & Prioritisation](soc-operations-and-blue-team/soc-l1-operations/soc-l1-alert-triage-and-prioritisation.md)
+  * [🛠️ SOC Metrics, SLAs & Performance Optimization](soc-operations-and-blue-team/soc-l1-operations/soc-metrics-slas-and-performance-optimization.md)
+* [📂 Core SOC Solutions (EDR, SIEM & SOAR)](soc-operations-and-blue-team/core-soc-solutions-edr-siem-and-soar/README.md)
+  * [SIEM Fundamentals & Log Ingestion](soc-operations-and-blue-team/core-soc-solutions-edr-siem-and-soar/siem-fundamentals-and-log-ingestion.md)
+  * [EDR (Endpoint Detection & Response)](soc-operations-and-blue-team/core-soc-solutions-edr-siem-and-soar/edr-endpoint-detection-and-response.md)
 
 ## 🧠 AI FOR CYBERSECURITY
 
