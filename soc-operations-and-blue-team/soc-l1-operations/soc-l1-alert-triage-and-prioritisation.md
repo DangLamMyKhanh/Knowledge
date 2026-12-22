@@ -1,4 +1,4 @@
-# 📝 SOC L1 Alert Triage & Prioritisation
+# SOC L1 Alert Triage & Prioritisation
 
 ## 1. Concept (Khái niệm cơ bản)
 

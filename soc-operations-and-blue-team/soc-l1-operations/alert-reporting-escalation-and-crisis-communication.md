@@ -1,4 +1,4 @@
-# 📜 Alert Reporting, Escalation & Crisis Communication
+# Alert Reporting, Escalation & Crisis Communication
 
 ## 1. Concept <a href="#id-1-concept-kh-i-ni-m-c-b-n" id="id-1-concept-kh-i-ni-m-c-b-n"></a>
 

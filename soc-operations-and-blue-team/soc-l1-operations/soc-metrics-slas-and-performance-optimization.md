@@ -1,4 +1,4 @@
-# 🛠️ SOC Metrics, SLAs & Performance Optimization
+# SOC Metrics, SLAs & Performance Optimization
 
 ## 1. Concept
 

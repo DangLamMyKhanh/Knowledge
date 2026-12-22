@@ -41,16 +41,19 @@
 ## 📝 SOC OPERATIONS & BLUE TEAM
 
 * [📂 SOC L1 Operations](soc-operations-and-blue-team/soc-l1-operations/README.md)
-  * [📜 Alert Reporting, Escalation & Crisis Communication](soc-operations-and-blue-team/soc-l1-operations/alert-reporting-escalation-and-crisis-communication.md)
-  * [💼 SOC Workbooks, Asset & Identity Lookups](soc-operations-and-blue-team/soc-l1-operations/soc-workbooks-asset-and-identity-lookups.md)
-  * [📝 SOC L1 Alert Triage & Prioritisation](soc-operations-and-blue-team/soc-l1-operations/soc-l1-alert-triage-and-prioritisation.md)
-  * [🛠️ SOC Metrics, SLAs & Performance Optimization](soc-operations-and-blue-team/soc-l1-operations/soc-metrics-slas-and-performance-optimization.md)
+  * [Alert Reporting, Escalation & Crisis Communication](soc-operations-and-blue-team/soc-l1-operations/alert-reporting-escalation-and-crisis-communication.md)
+  * [SOC Workbooks, Asset & Identity Lookups](soc-operations-and-blue-team/soc-l1-operations/soc-workbooks-asset-and-identity-lookups.md)
+  * [SOC L1 Alert Triage & Prioritisation](soc-operations-and-blue-team/soc-l1-operations/soc-l1-alert-triage-and-prioritisation.md)
+  * [SOC Metrics, SLAs & Performance Optimization](soc-operations-and-blue-team/soc-l1-operations/soc-metrics-slas-and-performance-optimization.md)
 * [📂 Core SOC Solutions (EDR, SIEM & SOAR)](soc-operations-and-blue-team/core-soc-solutions-edr-siem-and-soar/README.md)
   * [Elastic Stack (ELK) & KQL Basics](soc-operations-and-blue-team/core-soc-solutions-edr-siem-and-soar/elastic-stack-elk-and-kql-basics.md)
   * [SIEM Fundamentals & Log Ingestion](soc-operations-and-blue-team/core-soc-solutions-edr-siem-and-soar/siem-fundamentals-and-log-ingestion.md)
   * [Splunk Basics: Architecture & Navigation](soc-operations-and-blue-team/core-soc-solutions-edr-siem-and-soar/splunk-basics-architecture-and-navigation.md)
   * [EDR (Endpoint Detection & Response)](soc-operations-and-blue-team/core-soc-solutions-edr-siem-and-soar/edr-endpoint-detection-and-response.md)
   * [SOAR (Security Orchestration, Automation & Response)](soc-operations-and-blue-team/core-soc-solutions-edr-siem-and-soar/soar-security-orchestration-automation-and-response.md)
+* [📂 Cyber Defence Frameworks](soc-operations-and-blue-team/cyber-defence-frameworks/README.md)
+  * [The Pyramid of Pain](soc-operations-and-blue-team/cyber-defence-frameworks/the-pyramid-of-pain.md)
+  * [Lockheed Martin Cyber Kill Chain](soc-operations-and-blue-team/cyber-defence-frameworks/lockheed-martin-cyber-kill-chain.md)
 
 ## 🧠 AI FOR CYBERSECURITY
 

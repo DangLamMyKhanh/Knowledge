@@ -1,4 +1,4 @@
-# 💼 SOC Workbooks, Asset & Identity Lookups
+# SOC Workbooks, Asset & Identity Lookups
 
 ## 1. Concept
 
