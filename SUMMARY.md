@@ -37,6 +37,7 @@
 * [Web Attack Signatures](web-attack-signatures.md)
 * [📂 Cybersecurity Tools](cybersecurity-tools/README.md)
   * [Burp Suite](cybersecurity-tools/burp-suite.md)
+  * [Snort (IDS/IPS) & Rule Writing Handbook](cybersecurity-tools/snort-ids-ips-and-rule-writing-handbook.md)
 
 ## 📝 SOC OPERATIONS & BLUE TEAM
 
