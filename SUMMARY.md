@@ -38,6 +38,7 @@
 * [📂 Cybersecurity Tools](cybersecurity-tools/README.md)
   * [Burp Suite](cybersecurity-tools/burp-suite.md)
   * [Snort (IDS/IPS) & Rule Writing Handbook](cybersecurity-tools/snort-ids-ips-and-rule-writing-handbook.md)
+  * [IDS/IPS Rule Writing Master Cheatsheet (Snort & Suricata)](cybersecurity-tools/ids-ips-rule-writing-master-cheatsheet-snort-and-suricata.md)
 
 ## 📝 SOC OPERATIONS & BLUE TEAM
 
